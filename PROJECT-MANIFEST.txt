@@ -1,0 +1,4 @@
+Deporte Comunitario Arequipa
+Archivos: 22
+Stack: Next.js 14, TypeScript, PostgreSQL
+Arquitectura: Hexagonal
